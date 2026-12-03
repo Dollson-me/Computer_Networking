@@ -1,0 +1,53 @@
+site_name: Computer Networking — Knowledge Base
+docs_dir: docs
+theme: mkdocs
+markdown_extensions:
+  - tables
+  - fenced_code
+nav:
+  - Home: index.md
+  - Learning Path: learning-path.md
+  - Knowledge Base:
+      - "01 — Introduction to Networks": 01-introduction/index.md
+      - "02 — Network Fundamentals": 02-fundamentals/index.md
+      - "03 — Switch & IOS Fundamentals": 03-switch-ios/index.md
+      - "04 — Switch Security": 04-switch-security/index.md
+      - "05 — IP & Routing Concepts": 05-ip-routing/index.md
+      - "06 — Subnetting Concepts": 06-subnetting/index.md
+      - "07 — IPv4 & IPv6 Static Routing": 07-static-routing/index.md
+      - "08 — Dynamic Routing": 08-dynamic-routing/index.md
+      - "09 — VLANs & Trunk": 09-vlan-trunk/index.md
+      - "10 — Diagnostics & Troubleshooting": 10-troubleshooting/index.md
+      - "11 — Access Control Lists": 11-acl/index.md
+      - "12 — Infrastructure Services": 12-infrastructure/index.md
+  - Laboratories:
+      - Index: labs/index.md
+      - "NET-01-LS1 — Local Network Configuration": labs/net-01-ls1.md
+      - "NET-02-LS1 — Network Examination with Wireshark": labs/net-02-ls1.md
+      - "NET-03-LS1 — Packet Tracer Installation": labs/net-03-ls1.md
+      - "NET-03-LS2 — Initial Cisco Device Configuration": labs/net-03-ls2.md
+      - "NET-03-LS3 — Backing Up Config Files and Managing the IOS": labs/net-03-ls3.md
+      - "NET-04-LS1 — Configure and Verify Port Security": labs/net-04-ls1.md
+      - "NET-04-LS2 — Remote Access with SSH": labs/net-04-ls2.md
+      - "NET-05-LS1 — Converting Decimal, Binary, and Hex": labs/net-05-ls1.md
+      - "NET-05-LS2 — IPv4 and Initial Router Configuration": labs/net-05-ls2.md
+      - "NET-05-LS3 — Configure IPv6 Addressing": labs/net-05-ls3.md
+      - "NET-06-LS1 — Subnetting Practice": labs/net-06-ls1.md
+      - "NET-07-LS1 — Configuring IPv4 Static and Default Routes": labs/net-07-ls1.md
+      - "NET-08-LS1 — Configuring and Verifying RIPv2": labs/net-08-ls1.md
+      - "NET-08-LS2 — Configuring & Verifying OSPFv2": labs/net-08-ls2.md
+      - "NET-09-LS1 — Configuring VLANs, Trunks, and More": labs/net-09-ls1.md
+      - "NET-10-LS1 — Configure NTP and Syslog": labs/net-10-ls1.md
+      - "NET-11-LS1 — Implement Standard and Extended ACLs": labs/net-11-ls1.md
+      - "NET-12-L1 — Configure DHCPv4 on a Cisco Router": labs/net-12-l1.md
+  - Examples:
+      - Lab environment: examples/lab-environment.md
+      - Practices: examples/practice.md
+  - Final Project: projects/final-project.md
+  - Reference:
+      - Tools: reference/tools.md
+      - Resources: reference/resources.md
+      - Commands: reference/commands.md
+      - Original Commands: reference/original-commands.md
+      - Protocols & Ports: reference/protocols-ports.md
+      - Glossary: reference/glossary.md

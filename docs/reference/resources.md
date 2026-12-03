@@ -1,0 +1,83 @@
+# Resources — biblioteka odnośników
+
+[Indeks](../index.md)
+
+Odnośniki historyczne: dostępność, bezpieczeństwo plików i aktualność nie były sprawdzane online. Zasoby instalacyjne pobieraj w pierwszej kolejności z oficjalnych stron. Linki do dodatkowych prywatnych archiwów kursowych są w osobnym raporcie poza repozytorium.
+
+- <https://www.hackampus.com/book/480> — HackCampus — dostęp może wymagać konta kursowego
+- <https://pl.wikipedia.org/wiki/ARPANET>
+- <https://pl.wikipedia.org/wiki/Model_OSI>
+- <https://pl.wikipedia.org/wiki/Model_TCP/IP>
+- <https://www.dipol.com.pl/skretka_komputerowa_-_oznaczenia_standardy_pomiary_bib526.htm>
+- <https://www.submarinecablemap.com/>
+- <https://blog.programster.org/ethernet-cheatsheet>
+- <https://www.electronics-notes.com/articles/connectivity/ethernet-ieee-802-3/cables-types-pinout-cat-5-5e-6.php>
+- <https://www.boston.co.uk/blog/2019/05/01/network-cables-reference-guide.aspx>
+- <https://www.universalnetworks.co.uk/faq/what-does-utp-s-utp-ftp-stp-and-sftp-mean/>
+- <https://www.n2yo.com/>
+- <https://www.netia.pl/pl/blog/ipv4-vs-ipv6-%E2%80%93-co-to-za-protokoly-i-jakie-sa-miedz>
+- <http://kti.eti.pg.gda.pl/ktilab/ipv6-adr/ipv6-adresy.pdf>
+- <https://www.soisk-me.pl/klasa-iv-sieci/klasy-adresow-ip>
+- <https://i.ytimg.com/vi/D1avGPpSJHs/maxresdefault.jpg>
+- <http://www.lomilowka.pl/upload/file/PiMLSK/klasyadres%C3%B3wIP.pdf>
+- <https://www.itbridge.pl/baza-wiedzy/adresacja-ip-publiczne-i-prywatne-adresy-ipv4>
+- <https://pl.wikipedia.org/wiki/Strefa_Fresnela>
+- <https://www.bestpartner.pl/index.php?d=kfresnel>
+- <https://pl.wikipedia.org/wiki/Internet_Control_Message_Protocol>
+- <https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers>
+- <https://snipboard.io/rvm902.jpg>
+- <https://pl.wikipedia.org/wiki/EBCDIC>
+- <https://pl.wikipedia.org/wiki/Frame_Relay>
+- <https://www.guru99.com/types-of-ip-addresses.html>
+- <https://pmr.ii.pw.edu.pl/~pmr/ws/>
+- <https://www.wireshark.org/>
+- <https://www.adminsub.net/mac-address-finder/eui>
+- <https://access.redhat.com/sites/default/files/attachments/rh_ip_command_cheatsheet_1214_jcs_print.pdf>
+- <https://www.asus.com/pl/networking-iot-servers/whole-home-mesh-wifi-system/zenwifi-wifi-systems/asus-zenwifi-ax-hybrid-xp4/>
+- <https://sieci.infopl.info/>
+- <https://miroslawzelent.pl/nauka/the-slight-edge-jeff-olson/>
+- <https://www.komputronik.pl/informacje/co-to-jest-switch-czym-przelacznik-sieciowy-rozni-sie-od-routera/>
+- <https://community.fs.com/blog/different-types-of-routers-in-networking.html>
+- <https://www.spiceworks.com/tech/networking/articles/what-is-network-switch/>
+- <https://sieci.infopl.info/index.php/urzadzenia/switch>
+- <https://soisk.info/index.php/Typy_transmisji_danych:_unicast,_multicast,_broadcast>
+- <https://www.guru99.com/collision-broadcast-domain.html>
+- <https://www.vssmonitoring.com/types-of-ethernet-cables/>
+- <https://www.unitek-products.com/blogs/products>
+- <https://www.komputronik.pl/informacje/jaki-kabel-sieciowy-kabel-do-internetu/>
+- <https://cablesupply.com/rj45-ethernet-wiring-color-guides/>
+- <https://blog.laptopcontrol.pl/informatyka/kategorie-kabel-sieciowy-lan-skretka/>
+- <https://pasja-informatyki.pl/sieci-komputerowe/topologie-sieci/>
+- <https://pl.wikipedia.org/wiki/Regional_Internet_Registry>
+- <https://pl.wikipedia.org/wiki/Maska_podsieci>
+- <https://pasja-informatyki.pl/sieci-komputerowe/model-tcp-ip-iso-osi/>
+- <https://www.soisk-me.pl/klasa-iv-sieci/model-iso-osi-i-tcp-ip>
+- <http://oprogramowaniu.pl/czym-jest-enkapsulacja/>
+- <https://wiki.wireshark.org/CaptureFilters>
+- <https://www.wireshark.org/docs/wsug_html_chunked/>
+- <https://bugs.wireshark.org/bugzilla/attachment.cgi?id=11612>
+- <https://wiki.wireshark.org/SampleCaptures>
+- <https://wiki.wireshark.org/uploads/__moin_import__/attachments/SampleCaptures/dhcp.pcap>
+- <https://rioco.pl/komendy/komendy-ciscoios/>
+- <https://wiki.wireshark.org/uploads/__moin_import__/attachments/SampleCaptures/dns-icmp.pcapng.gz>
+- <https://ia601604.us.archive.org/20/items/cisco-packet-tracer-821-ubuntu-64bit/CiscoPacketTracer_821_Windows_64bit.exe> — Historyczny link instalatora Packet Tracer (nieoficjalny mirror; preferuj Cisco, nie zweryfikowano pliku)
+- <https://www.hackampus.com/practices/book/480/chapter/2945> — HackCampus — dostęp może wymagać konta kursowego
+- <https://www.cloudshark.org/captures/849d3c7f09d3>
+- <https://www.cisco.com/c/en/us/support/docs/routers/7200-series-routers/12219-17.html>
+- <https://www.browserling.com/tools/ip-to-bin>
+- <https://www.browserling.com/tools/bin-to-ip>
+- <https://42.pl/ipcalc/>
+- <https://ipwithease.com/ospf-timers/>
+- <https://www.ciscopress.com/articles/article.asp?p=2294214&seqNum=2>
+- <https://pasja-informatyki.pl/sieci-komputerowe/>
+- <https://id.cisco.com/signin/register>
+- <https://www.netacad.com/courses/packet-tracer/introduction-packet-tracer>
+- <http://www.cisco.com/techsupport>
+- <http://www.cyber.com>
+- <http://www.facebook.com>
+- <http://www.cisco.com>
+- <http://juice-shop.herokuapp.com/#/>
+- <http://hack-yourself-first.com/>
+- <http://www.bing.com>
+- <http://www.google-analytics.com>
+- <http://www.cyberpro.com> — Nazwa web servera używana w Packet Tracer — nie testować poza symulatorem
