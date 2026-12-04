@@ -1,4 +1,4 @@
-# Computer Networking — Knowledge Base
+# Computer Networking
 
 Wiedza techniczna sieci, Cisco IOS, Packet Tracer.
 
