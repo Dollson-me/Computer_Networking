@@ -1,6 +1,6 @@
 # Computer Networking — Knowledge Base
 
-Wiedza techniczna sieci, Cisco IOS, Packet Tracer i cyberbezpieczeństwa.
+Wiedza techniczna sieci, Cisco IOS, Packet Tracer.
 
 ## Learning Path
 
