@@ -40,7 +40,7 @@ Wiedza techniczna sieci, Cisco IOS, Packet Tracer i cyberbezpieczeństwa.
 - [NET-09-LS1 — Configuring VLANs, Trunks, and More](docs/labs/net-09-ls1.md)
 - [NET-10-LS1 — Configure NTP and Syslog](docs/labs/net-10-ls1.md)
 - [NET-11-LS1 — Implement Standard and Extended ACLs](docs/labs/net-11-ls1.md)
-- [NET-12-L1 — Configure DHCPv4 on a Cisco Router](docs/labs/net-12-l1.md) *(brak pełnej instrukcji kursowej)*
+- [NET-12-L1 — Configure DHCPv4 on a Cisco Router](docs/labs/net-12-l1.md)
 - [Lab environment](docs/examples/lab-environment.md)
 - [Short practices](docs/examples/practice.md)
 
