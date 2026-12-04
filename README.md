@@ -47,7 +47,7 @@ Wiedza techniczna sieci, Cisco IOS, Packet Tracer i cyberbezpieczeństwa.
 
 ## Final Project
 
-[Projekt Cisco — 9 zadań](docs/projects/final-project.md)
+[Projekt Cisco](docs/projects)
 
 ## References
 
