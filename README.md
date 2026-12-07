@@ -2,15 +2,11 @@
 
 Wiedza techniczna sieci, Cisco IOS / Packet Tracer.
 
-## Learning Path
-
 - [Learning Path](LEARNING-PATH.md)
 
-## Project
+- [Projekt Cisco](docs/projects)
 
-[Projekt Cisco](docs/projects)
-
-## Knowledge Base 
+### Knowledge Base 
 
 1. [Introduction to Networks](docs/01-introduction/index.md)
 2. [Network Fundamentals](docs/02-fundamentals/index.md)
@@ -25,7 +21,7 @@ Wiedza techniczna sieci, Cisco IOS / Packet Tracer.
 11. [Access Control Lists](docs/11-acl/index.md)
 12. [Infrastructure Services](docs/12-infrastructure/index.md)
 
-## [Laboratories](docs/labs/index.md)
+### [Laboratories](docs/labs/index.md)
 
 - [NET-01-LS1 — Local Network Configuration](docs/labs/net-01-ls1.md)
 - [NET-02-LS1 — Network Examination with Wireshark](docs/labs/net-02-ls1.md)
@@ -49,7 +45,7 @@ Wiedza techniczna sieci, Cisco IOS / Packet Tracer.
 - [Short practices](docs/examples/practice.md)
 
 
-## References
+### References
 
 - [Commands Reference](docs/reference/commands.md)
 - [Original Commands](docs/reference/original-commands.md)
